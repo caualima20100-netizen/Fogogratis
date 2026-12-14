@@ -3705,7 +3705,7 @@ function lobbyFrame(now,dt){
 let musicOn=true,musicTimer=null,mStep=0;
 try{musicOn=localStorage.getItem('fgMute')!=='1';}catch(e){}
 const MCH=[[110,220,261.6,329.6],[87.3,174.6,220,261.6],[98,196,246.9,293.7],[82.4,164.8,207.7,246.9]];
-const LBM=new Audio('lobby.mp3');LBM.loop=true;LBM.volume=.3;LBM.preload='auto';   // música do lobby (arquivo único: não toca 2 vezes por cima)
+const LBM=new Audio('lobby2.mp3?v=2');LBM.loop=true;LBM.volume=.3;LBM.preload='auto';   // música do lobby (arquivo único: não toca 2 vezes por cima)
 function musicStart(){if(!musicOn||!lobbyOpen||!LBM.paused)return;const r=LBM.play();if(r&&r.catch)r.catch(()=>{});}
 function musicStop(){LBM.pause();}
 document.addEventListener('visibilitychange',()=>{if(document.hidden)LBM.pause();else musicStart();});
